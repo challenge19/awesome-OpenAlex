@@ -47,9 +47,19 @@ If you find this work useful, welcome to cite us.
 <h3 id='affliation-quality'>1.4 Affiliation coverage and quality</h3>
 <h3 id='document-type-quality'>1.5 Document type coverage and quality</h3>
 <h3 id='retraction-quality'>1.6 Retraction-related information coverage and quality</h3>
-<h3 id='others-quality'>1.7 Other infomration coverage and quality</h3>
+<h3 id='others-quality'>1.7 Other information coverage and quality</h3>
 
 <h2 id='applications'>2. Research and analysis using OpenAlex</h2>
 <h3 id='science-map-applications'>2.1 Science Map using OpenAlex</h3>
 <h3 id='evaluation-applications'>2.2 Citation based research evaluation</h3>
 
+
+---
+## OpenAlex Living Review Group
+*Ordered by Alphabet*
+- BU Yi(Peking University)
+- MAO Jin(Wuhan University)
+- SHEN Zhesi(National Science Library, Chinese Academy of Sciences)
+- SHI Dongbo(Tsinghua Univeristy)
+
+---
