@@ -60,6 +60,6 @@ If you find this work useful, welcome to cite us.
 - BU Yi(Peking University)
 - MAO Jin(Wuhan University)
 - SHEN Zhesi(National Science Library, Chinese Academy of Sciences)
-- SHI Dongbo(Tsinghua Univeristy)
+- SHI Dongbo(BIMSA)
 
 ---
