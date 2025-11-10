@@ -43,6 +43,8 @@ If you find this work useful, welcome to cite us.
 
 <h3 id='publication-quality'>1.1 Publication coverage and quality</h3>
 <h3 id='citation-quality'>1.2 Citation coverage and quality</h3>
+1. Culbert JH, Hobert A, Jahn N, et al. Reference coverage analysis of OpenAlex compared to Web of Science and Scopus. Scientometrics. 2025;130(4):2475-2492. doi:10.1007/s11192-025-05293-3
+
 <h3 id='journal-quality'>1.3 Journal coverage and quality</h3>
 <h3 id='affliation-quality'>1.4 Affiliation coverage and quality</h3>
 <h3 id='document-type-quality'>1.5 Document type coverage and quality</h3>
